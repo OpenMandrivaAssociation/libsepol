@@ -13,10 +13,10 @@
 Summary: 	SELinux binary policy manipulation library
 Name: 		libsepol
 Version: 	3.11
-Release: 	1
+Release: 	2
 License: 	GPL
 Group: 		System/Libraries
-URL:		https://www.selinuxproject.org
+URL:		https://github.com/SELinuxProject/selinux/wiki
 Source0:	https://github.com/SELinuxProject/selinux/releases/download/%{version}/libsepol-%{version}.tar.gz
 BuildRequires:	make
 BuildRequires:	flex
